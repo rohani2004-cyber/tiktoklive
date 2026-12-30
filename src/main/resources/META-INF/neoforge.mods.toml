@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="tiktoklive"
+version="1.0.0"
+displayName="TikTok Live Gift"
+description="Gift dan follow TikTok Live menjadi aksi di Minecraft (lewat TikFinity)."
+
+[[dependencies.tiktoklive]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tiktoklive]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
